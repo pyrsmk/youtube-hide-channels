@@ -1,30 +1,30 @@
 # YouTube Hide Channels
 
-YouTube ne permet pas de bannir une chaîne. Cette extension Chrome comble ce manque : ajoute une chaîne à ta liste noire, et elle disparaît complètement de YouTube, de YouTube mobile et de YouTube Music.
+YouTube doesn't let you ban a channel. This Chrome extension fills the gap: add a channel to your blacklist and it disappears entirely from YouTube, YouTube mobile and YouTube Music.
 
-## Fonctionnalités
+## Features
 
-- **Masquage partout** : accueil, recherche, recommandations, abonnements, playlists, file de lecture, Shorts, commentaires, publications, liste des abonnements du menu latéral, et titres, albums et artistes sur YouTube Music.
-- **Bouton « Masquer la chaîne »** dans le menu ⋮ de chaque vidéo, playlist, Short ou commentaire.
-- **Bouton sur la page de la chaîne**, à côté de « S'abonner », pour masquer ou réafficher la chaîne.
-- **Accès direct préservé** : un lien vers une vidéo ou vers la page d'une chaîne masquée s'ouvre normalement.
-- **Liste des chaînes masquées** dans la fenêtre de l'extension, pour en réafficher une.
-- **Synchronisation** de la liste entre tous les Chrome connectés au même compte.
-- **Dans la langue de YouTube** : anglais, français, espagnol, allemand, italien, portugais, néerlandais, polonais, russe, turc, japonais, coréen et chinois.
+- **Hidden everywhere**: home, search, recommendations, subscriptions, playlists, play queue, Shorts, comments, posts, the subscriptions list in the sidebar, and songs, albums and artists on YouTube Music.
+- **"Hide channel" button** in the ⋮ menu of every video, playlist, Short or comment.
+- **Button on the channel page**, next to "Subscribe", to hide or show the channel again.
+- **Direct access preserved**: a link to a video or to the page of a hidden channel opens normally.
+- **List of hidden channels** in the extension popup, to show any of them again.
+- **Sync** of the list across every Chrome signed in to the same account.
+- **In YouTube's language**: English, French, Spanish, German, Italian, Portuguese, Dutch, Polish, Russian, Turkish, Japanese, Korean and Chinese.
 
 ## Installation
 
-1. Télécharge ou clone ce dossier.
-2. Ouvre `chrome://extensions` et active le **mode développeur**.
-3. Clique sur **Charger l'extension non empaquetée** et sélectionne le dossier.
+1. Download or clone this folder.
+2. Open `chrome://extensions` and enable **Developer mode**.
+3. Click **Load unpacked** and select the folder.
 
-## Utilisation
+## Usage
 
-- Pour masquer une chaîne, ouvre le menu ⋮ d'une de ses vidéos et choisis **Masquer la chaîne**. Tu peux aussi cliquer sur le bouton **Masquer la chaîne** de sa page.
-- Pour la réafficher, clique sur l'icône de l'extension puis sur **Afficher** en face de la chaîne. Tu peux aussi cliquer sur **Afficher la chaîne** depuis sa page.
+- To hide a channel, open the ⋮ menu of one of its videos and choose **Hide channel**. You can also click the **Hide channel** button on its page.
+- To show it again, click the extension icon, then **Show** next to the channel. You can also click **Show channel** on its page.
 
-## Limites
+## Limitations
 
-- Les Shorts de l'accueil et de la recherche sur ordinateur n'indiquent pas leur chaîne : ils restent visibles.
-- Un même créateur peut avoir plusieurs chaînes (fréquent pour les artistes sur YouTube Music). Chacune se masque séparément.
-- La liste synchronisée est limitée à environ 500 chaînes.
+- Shorts on the desktop home page and in desktop search results don't expose their channel: they stay visible.
+- A single creator may own several channels (common for artists on YouTube Music). Each one has to be hidden separately.
+- The synced list is limited to about 500 channels.
